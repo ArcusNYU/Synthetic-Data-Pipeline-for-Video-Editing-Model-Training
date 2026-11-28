@@ -40,6 +40,15 @@ Click a preview to open the corresponding MP4.
   <a href="examples/sample_01.mp4"><img src="examples/sample_01_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 1"></a>
   <a href="examples/sample_02.mp4"><img src="examples/sample_02_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 2"></a>
   <a href="examples/sample_03.mp4"><img src="examples/sample_03_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 3"></a>
+  <a href="examples/sample_04.mp4"><img src="examples/sample_04_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 4"></a>
+  <a href="examples/sample_05.mp4"><img src="examples/sample_05_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 5"></a>
+  <a href="examples/sample_06.mp4"><img src="examples/sample_06_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 6"></a>
+  <a href="examples/sample_07.mp4"><img src="examples/sample_07_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 7"></a>
+  <a href="examples/sample_08.mp4"><img src="examples/sample_08_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 8"></a>
+  <a href="examples/sample_09.mp4"><img src="examples/sample_09_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 9"></a>
+  <a href="examples/sample_10.mp4"><img src="examples/sample_10_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 10"></a>
+  <a href="examples/sample_11.mp4"><img src="examples/sample_11_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 11"></a>
+  <a href="examples/sample_12.mp4"><img src="examples/sample_12_preview.gif" width="32%" alt="Synthetic hairstyle-editing sample 12"></a>
 </p>
 
 ## Repository layout
